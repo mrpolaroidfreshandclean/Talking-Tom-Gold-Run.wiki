@@ -3,6 +3,7 @@ Welcome to the Talking-Tom-Gold-Run wiki!
 First you will need to download PYTHON! (you need to create a local server)
 
 And then go to the game files
+
 <img width="612" height="377" alt="image" src="https://github.com/user-attachments/assets/5297349f-7d44-48a3-9340-ab02017bd1b4" />
 
 Inside you need to create a .bat with this code inside (if you don't know how to make a .bat just search up)
