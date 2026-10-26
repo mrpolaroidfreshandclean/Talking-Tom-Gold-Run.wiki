@@ -17,3 +17,7 @@ Do you see that ThreadingHTTPServer(('127.0.0.1', 8111) ? that 8111 it's a port,
 8111
 5500
 3000
+
+And when you open that .bat a cmd window will show up (it's like a debug)
+
+<img width="989" height="517" alt="image" src="https://github.com/user-attachments/assets/7ea4e177-b7ee-4064-8902-fa81b96b08d7" />
